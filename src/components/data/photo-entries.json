@@ -1,0 +1,53 @@
+{
+    "itemlist":
+    [
+        {
+            "src": "GuineaPig1.jpg",
+            "name": "Mittens",
+            "breed": "American",
+            "favorite_snack": "Cilantro",
+            "photo_by": "Pete F on Unsplash"
+    
+        },
+
+        {
+            "src": "GuineaPig2.jpg",
+            "name": "Cute Button",
+            "breed": "Teddy",
+            "favorite_snack": "Banana",
+            "photo_by": "Pete F on Unsplash"
+        },
+
+        {
+            "src": "GuineaPig3.jpg",
+            "name": "Brownie",
+            "breed": "Silkie",
+            "favorite_snack": "Cucumber",
+            "photo_by": "Jamie Dorman on Unsplash"
+        },
+
+        {
+            "src": "GuineaPig4.jpeg",
+            "name": "Chips",
+            "breed": "Abyssian",
+            "favorite_snack": "Celery",
+            "photo_by": "robert6666 on Adobe Stock"
+        },
+
+        {
+            "src": "GuineaPig5.png",
+            "name": "Princess",
+            "breed": "Peruvian",
+            "favorite_snack": "Apple",
+            "photo_by": "molochszczecin on Canva"
+        },
+
+        {
+            "src": "GuineaPig6.jpg",
+            "name": "Vanilla Bean",
+            "breed": "Skinny",
+            "favorite_snack": "Melon",
+            "photo_by": "niki_emmert on Canva"
+        }
+    ]
+}
